@@ -8,7 +8,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final books = [
-      Book("Beyond", 60, "assets/beyond.jpg"),
+      Book("Beyond", 90, "assets/beyond.jpg"),
       Book("Harry Potter", 50, "assets/harry.jpg"),
       Book("Memory", 30, "assets/memory.jpg"),
       Book("Lonely", 30, "assets/lonely.jpg"),
